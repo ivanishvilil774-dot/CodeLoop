@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/challenge.css">
+    <link rel="stylesheet" href="CSS/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+</head>
+<body>
+        <header>
+        <div class="headerconteiner">
+            <div class="logo">
+                <img src="imgs/logo.png" alt="CodeLoop Logo">
+            </div>
+            <div class="nav-conteiner">
+                <nav>
+                    <ul>
+                        <li><a href="home.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="challenge.html"><i class="fas fa-trophy"></i> Challenge</a></li>
+                        <li><a href="chat.html"><i class="fas fa-comments"></i> Chat</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <a href="prodil.html">
+                <div class="userimg">
+                <img id="header-profile-img" src="imgs/deefault-removebg-preview.png" alt="User">
+                <p id="header-username">CodeLoop User</p>
+            </div>
+            </a>
+        </div>
+    </header>
+
+<main>
+    <div id="main-contain">
+        <div class="cards" id="card1">
+            <div class="level">
+                <p>level 10</p>
+                <p class="name">String Flipper</p>
+            </div>
+            <div class="disqription">
+                <p>Reverse any word that’s given to you!
+                    Write a function that takes a string and returns it backward.
+                    Example: "hello" → "olleh"</p>
+            </div>
+            <button class="start-cheleng" id="cheleng1">Start</button>
+        </div>
+        <div class="cards" id="card2">
+            <div class="level">
+                <p>level 100</p>
+                <p class="name">Array Master</p>
+            </div>
+            <div class="disqription">
+                <p>Time to show your logic!
+                    Write a function that receives a list of numbers and returns the second largest number.
+                    Example: [3, 7, 2, 9, 5] → 7</p>
+            </div>
+            <button class="start-cheleng" id="cheleng2">Start</button>
+        </div>
+        <div class="cards" id="card3">
+            <div class="level">
+                <p>level 1000</p>
+                <p class="name">Code Cipher</p>
+            </div>
+            <div class="disqription">
+                <p>Can you outsmart the machine?
+                    Write a function that encodes text using a simple Caesar cipher, shifting every letter by 3 positions.
+                    Example: "abc" → "def", "xyz" → "abc"</p>
+            </div>
+            <button class="start-cheleng" id="cheleng3">Start</button>
+        </div>
+    </div>
+
+    <div class="firstinput" id="first">
+        <div class="leftside">
+            <div class="heade">
+                <h1>String Flipper</h1>
+                <p>level 10</p>
+            </div>
+            <div class="discription">
+                <p>Reverse any word that’s given to you! Example: "hello" → "olleh"</p>
+            </div>
+        </div>
+        <div class="rightside">
+            <textarea id="codeinput1"></textarea>
+            <button type="button">check</button>
+            <button type="button" class="goback">Go Back</button>
+        </div>
+    </div>
+
+    <div class="firstinput" id="second">
+        <div class="leftside">
+            <div class="heade">
+                <h1>Array Master</h1>
+                <p>level 100</p>
+            </div>
+            <div class="discription">
+                <p>Find the second largest number. Example: [3, 7, 2, 9, 5] → 7</p>
+            </div>
+        </div>
+        <div class="rightside">
+            <textarea id="codeinput2"></textarea>
+            <button type="button">check</button>
+            <button type="button" class="goback">Go Back</button>
+        </div>
+
+    </div>
+
+    <div class="firstinput" id="therd">
+        <div class="leftside">
+            <div class="heade">
+                <h1>Code Cipher</h1>
+                <p>level 1000</p>
+            </div>
+            <div class="discription">
+                <p>Encode text using a Caesar cipher shifting every letter by +3. Example: "abc" → "def"</p>
+            </div>
+        </div>
+        <div class="rightside">
+            <textarea id="codeinput3"></textarea>
+            <button type="button">check</button>
+            <button type="button" class="goback">Go Back</button>
+        </div>
+    </div>
+</main>
+
+
+
+
+    
+    <div class="mobilenavmenu">
+        <div class="nav-conteiner-mobile">
+            <nav>
+                <ul>
+                    <li><a href="home.html" class="active"><i class="fas fa-home"></i></a></li>
+                    <li><a href="challenge.html"><i class="fas fa-trophy"></i></a></li>
+                    <li><a href="chat.html"><i class="fas fa-comments"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <script src="JS/home.js"></script>
+    <script src="JS/challenge.js"></script>
+</body>
+</html>

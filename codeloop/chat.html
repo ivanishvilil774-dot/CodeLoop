@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/chat.css">
+    <link rel="stylesheet" href="CSS/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" href="imgs/logo.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <div class="headerconteiner">
+            <div class="logo">
+                <img src="imgs/logo.png" alt="CodeLoop Logo">
+            </div>
+            <div class="nav-conteiner">
+                <nav>
+                    <ul>
+                        <li><a href="home.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="challenge.html"><i class="fas fa-trophy"></i> Challenge</a></li>
+                        <li><a href="chat.html"><i class="fas fa-comments"></i> Chat</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <a href="prodil.html">
+                <div class="userimg">
+                <img id="header-profile-img" src="imgs/deefault-removebg-preview.png" alt="User">
+                <p id="header-username">CodeLoop User</p>
+            </div>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <div class="main-container">
+            <div class="serchconteiner" id="searchContainer">
+                <div class="search-section">
+                    <input type="text" id="searchInput" placeholder="Search user...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="sidebar-header">
+                    <h3><i class="fas fa-users"></i> Suggested Users</h3>
+                </div>
+                <ul id="userList">
+                    <li><img src="imgs/LUKA-AI.png" alt=""><span>LUK-AI</span></li>
+                    <li><img src="imgs/Brooklynn.png" alt=""><span>Brooklynn</span></li>
+                    <li><img src="imgs/Jessica.png" alt=""><span>Jessica</span></li>
+                    <li><img src="imgs/Jameson.png" alt=""><span>Jameson</span></li>
+                    <li><img src="imgs/Eden.png" alt=""><span>Eden</span></li>
+                    <li><img src="imgs/Sadie.png" alt=""><span>Sadie</span></li>
+                    <li><img src="imgs/Wyatt.png" alt=""><span>Wyatt</span></li>
+                    <li><img src="imgs/Andrea.png" alt=""><span>Andrea</span></li>
+                    <li><img src="imgs/Destiny.png" alt=""><span>Destiny</span></li>
+                    <li><img src="imgs/Katherine.png" alt=""><span>Katherine</span></li>
+                    <li><img src="imgs/Kingston.png" alt=""><span>Kingston</span></li>
+                    <li><img src="imgs/Ryan.png" alt=""><span>Ryan</span></li>
+                    <li><img src="imgs/Aidan.png" alt=""><span>Aidan</span></li>
+                </ul>
+            </div>
+                <div class="meing-section">
+                <div class="mesig-header">
+                    <div class="info">
+                        <img src="imgs/LUKA-AI.png" alt="">
+                        <h1>LUKA-AI</h1>
+                    </div>
+                    <button class="dilitchat"><i class="fa-solid fa-trash"></i></button>
+                </div>
+
+                <div id="chat-box" class="chat-box">
+                    <div class="response">
+                    <p>Hello, I’m <b>Luka-AI</b> — creator of <b>CODELOOP</b>.</p>
+                    </div>
+                </div>
+
+                <div class="userquestion">
+                    <div class="questons">
+                    <button id="q1">What inspired you to create CODELOOP?</button>
+                    <button id="q2">Any tips for beginners learning to code?</button>
+                    <button id="q3">What’s your dream project to build?</button>
+                    <button id="q4">What kind of projects are you working on now?</button>
+                    <button id="q5">Who or what motivates you to keep coding?</button>
+                    <button id="q6">What’s your favorite programming language?</button>
+                    </div>
+                </div>
+                </div>
+
+        </div>
+    </main>
+
+
+        <div class="mobilenavmenu">
+        <div class="nav-conteiner-mobile">
+            <nav>
+                <ul>
+                    <li><a href="home.html" class="active"><i class="fas fa-home"></i></a></li>
+                    <li><a href="challenge.html"><i class="fas fa-trophy"></i></a></li>
+                    <li><a href="chat.html"><i class="fas fa-comments"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <script src="JS/chat.js"></script>
+</body>
+</html>

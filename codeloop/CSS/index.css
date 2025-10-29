@@ -1,0 +1,292 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d1b69 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main container */
+.main-container {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Hero section */
+.hero-section {
+    flex: 1;
+    color: white;
+    padding: 20px;
+    min-width: 300px;
+    max-width: 600px;
+}
+
+.hero-section h1 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #9d4edd, #6a0dad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    line-height: 1.2;
+}
+
+.hero-section p {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    margin-bottom: 30px;
+    color: #d8b4fe;
+    line-height: 1.6;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #d8b4fe;
+    font-size: clamp(0.9rem, 1.5vw, 1rem);
+}
+
+.feature i {
+    color: #9d4edd;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+/* Auth container */
+.auth-container {
+    flex: 0 0 450px;
+    min-width: 300px;
+    max-width: 100%;
+}
+
+/* Container */
+.login-container {
+    background-color: rgba(0, 0, 0, 0.8);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(106, 13, 173, 0.3);
+    width: 100%;
+    padding: 40px 30px;
+    color: white;
+    border: 1px solid #6a0dad;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+/* Titles */
+.login-container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 600;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    background: linear-gradient(to right, #9d4edd, #6a0dad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Forms */
+.form-wrapper {
+    width: 100%;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+label {
+    font-weight: 500;
+    color: #d8b4fe;
+    font-size: 14px;
+}
+
+input {
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #3a3a3a;
+    background-color: #1a1a1a;
+    color: white;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+input:focus {
+    outline: none;
+    border-color: #9d4edd;
+    box-shadow: 0 0 0 2px rgba(157, 78, 221, 0.2);
+}
+
+/* Buttons */
+button {
+    padding: 15px;
+    border-radius: 8px;
+    border: none;
+    background: linear-gradient(to right, #6a0dad, #9d4edd);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+}
+
+button:hover {
+    background: linear-gradient(to right, #5a0b9d, #8a3dd8);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(106, 13, 173, 0.4);
+}
+
+/* Links */
+a {
+    text-align: center;
+    color: #d8b4fe;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+    display: block;
+    width: 100%;
+}
+
+a:hover {
+    color: #9d4edd;
+    text-decoration: underline;
+}
+
+/* Hide the register form by default */
+#register-section {
+    display: none;
+}
+
+/* Code snippets */
+.code-snippet {
+    background: #1a1a1a;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 4px solid #9d4edd;
+    font-family: 'Courier New', monospace;
+    font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+    color: #d8b4fe;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+/* Mobile-first responsive design */
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+        gap: 30px;
+        padding: 10px;
+    }
+    
+    .hero-section {
+        text-align: center;
+        padding: 10px;
+    }
+    
+    .features {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .auth-container {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 400px;
+    }
+    
+    .login-container {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    .login-container {
+        padding: 25px 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 1.8rem;
+    }
+    
+    .hero-section p {
+        font-size: 1rem;
+    }
+    
+    .feature {
+        justify-content: center;
+    }
+    
+    input, button {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 320px) {
+    .main-container {
+        gap: 20px;
+    }
+    
+    .login-container {
+        padding: 20px 15px;
+    }
+    
+    .hero-section {
+        padding: 5px;
+    }
+}
+
+/* Large screens */
+@media (min-width: 1200px) {
+    .main-container {
+        max-width: 1400px;
+    }
+}
+
+/* Very small screens */
+@media (max-width: 280px) {
+    .features {
+        grid-template-columns: 1fr;
+    }
+    
+    .feature {
+        font-size: 0.8rem;
+    }
+    
+    .login-container {
+        padding: 15px 10px;
+    }
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeLoop Login</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="shortcut icon" href="imgs/logo.png" type="image/x-icon">
+</head>
+<body>
+<div class="main-container">
+        <!-- Hero Section -->
+        <div class="hero-section">
+            <h1>CodeLoop: Where Developers Connect & AI Collaborates</h1>
+            <p>The next-generation social platform built specifically for programmers. Share code, solve challenges, and collaborate with AI-powered assistance.</p>
+        </div>
+
+        <!-- Auth Section -->
+        <div class="auth-container">
+            <!-- LOGIN PAGE -->
+            <div class="login-container" id="login-section">
+                <h1>Welcome Back</h1>
+                <div class="form-wrapper">
+                    <form id="login-form">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" name="email" required>
+
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" name="password" required>
+
+                        <button type="submit" id="login-submit">
+                            <i class="fas fa-sign-in-alt"></i> Log In
+                        </button>
+                        <a href="#" id="go-to-register">New to CodeLoop? Create Account</a>
+                    </form>
+                </div>
+            </div>
+
+            <!-- REGISTER PAGE -->
+            <div class="login-container" id="register-section">
+                <h1>Join CodeLoop</h1>
+                <div class="form-wrapper">
+                    <form id="register-form">
+                        <label for="register-email">Email</label>
+                        <input type="email" id="register-email" name="email" required>
+
+                        <label for="register-username">Username</label>
+                        <input type="text" id="register-username" name="username" required>
+
+                        <label for="register-password">Password</label>
+                        <input type="password" id="register-password" name="password" required>
+
+                        <button type="submit" id="register-submit">
+                            <i class="fas fa-user-plus"></i> Create Account
+                        </button>
+                        <a href="#" id="go-to-login">Already have an account? Log In</a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="JS/index.js"></script>
+</body>
+</html>

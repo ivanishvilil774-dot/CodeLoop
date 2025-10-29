@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - CodeLoop</title>
+    <link rel="stylesheet" href="CSS/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" href="imgs/logo.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <div class="headerconteiner">
+            <div class="logo">
+                <img src="imgs/logo.png" alt="CodeLoop Logo">
+            </div>
+            <div class="nav-conteiner">
+                <nav>
+                    <ul>
+                        <li><a href="home.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="challenge.html"><i class="fas fa-trophy"></i> Challenge</a></li>
+                        <li><a href="chat.html"><i class="fas fa-comments"></i> Chat</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <a href="prodil.html">
+                <div class="userimg">
+                <img id="header-profile-img" src="imgs/deefault-removebg-preview.png" alt="User">
+                <p id="header-username">CodeLoop User</p>
+            </div>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <div class="main-container">
+            <!-- Sidebar -->
+            <div class="serchconteiner" id="searchContainer">
+                <div class="search-section">
+                    <input type="text" id="searchInput" placeholder="Search user...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="sidebar-header">
+                    <h3><i class="fas fa-users"></i> Suggested Users</h3>
+                </div>
+                <ul id="userList">
+                    <li><img src="imgs/LUKA-AI.png" alt=""><span><a href="chat.html">LUK-AI</a></span></li>
+                    <li><img src="imgs/Brooklynn.png" alt=""><span><a href="chat.html">Brooklynn</a></span></li>
+                    <li><img src="imgs/Jessica.png" alt=""><span><a href="chat.html">Jessica</a></span></li>
+                    <li><img src="imgs/Jameson.png" alt=""><span><a href="chat.html">Jameson</a></span></li>
+                    <li><img src="imgs/Eden.png" alt=""><span><a href="chat.html">Eden</a></span></li>
+                    <li><img src="imgs/Sadie.png" alt=""><span><a href="chat.html">Sadie</a></span></li>
+                    <li><img src="imgs/Wyatt.png" alt=""><span><a href="chat.html">Wyatt</a></span></li>
+                    <li><img src="imgs/Andrea.png" alt=""><span><a href="chat.html">Andrea</a></span></li>
+                    <li><img src="imgs/Destiny.png" alt=""><span><a href="chat.html">Destiny</a></span></li>
+                    <li><img src="imgs/Katherine.png" alt=""><span><a href="chat.html">Katherine</a></span></li>
+                    <li><img src="imgs/Kingston.png" alt=""><span><a href="chat.html">Kingston</a></span></li>
+                    <li><img src="imgs/Ryan.png" alt=""><span><a href="chat.html">Ryan</a></span></li>
+                    <li><img src="imgs/Aidan.png" alt=""><span><a href="chat.html">Aidan</a></span></li>
+                </ul>
+            </div>
+
+            <!-- Posts Feed -->
+            <div class="pictures-container">
+                <!-- Create Post Card -->
+                <div class="create-post-card">
+                    <div class="create-post-header">
+                        <img id="create-post-profile" src="imgs/deefault-removebg-preview.png" alt="User">
+                        <input type="text" placeholder="What's on your mind?" id="post-input">
+                    </div>
+                    <div class="create-post-actions">
+                        <button class="post-submit-btn" id="submit-post-btn">
+                            Post
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Post 1 -->
+                <div class="post">
+                    <div class="post-header">
+                        <img src="imgs/Brooklynn.png" alt="User" class="post-profile">
+                        <div class="post-user-info">
+                            <p class="post-username">Brooklynn</p>
+                            <span class="post-time">2 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p>Just finished my React project! 🎉 So excited to share this with everyone.</p>
+                    </div>
+                    <div class="picturs">
+                        <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="React project">
+                    </div>
+                    <div class="post-footer">
+                        <div class="likes">
+                            <i class="fa-solid fa-heart likefunction"></i>
+                            <p class="numberoflikes">24 likes</p>
+                        </div>
+                        <div class="coments">
+                            <i class="fa-solid fa-comment"></i>
+                            <p>8 comments</p>
+                        </div>
+                    </div>
+                    <div class="coment-sectins">
+                        <div class="comentss">
+                            <div class="coment-user">
+                                <img src="imgs/Jameson.png" alt="User" class="userimgs">
+                                <p class="usersnamwe">Jameson</p>
+                            </div>
+                            <div class="coment-text">
+                                console.log("This looks amazing! What state management did you use?");
+                            </div>
+                        </div>
+                        <div class="comentss">
+                            <div class="coment-user">
+                                <img src="imgs/Brooklynn.png" alt="User" class="userimgs">
+                                <p class="usersnamwe">Brooklynn</p>
+                            </div>
+                            <div class="coment-text">
+                                // Used Redux Toolkit! Made everything so much simpler 😊
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comment-input-container">
+                        <input type="text" class="comment-input" placeholder="Add a comment...">
+                        <button class="comment-btn">Post</button>
+                    </div>
+                </div>
+
+                <!-- Post 2 -->
+                <div class="post">
+                    <div class="post-header">
+                        <img src="imgs/Jameson.png" alt="User" class="post-profile">
+                        <div class="post-user-info">
+                            <p class="post-username">Jameson</p>
+                            <span class="post-time">5 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p>Python algorithm challenge completed! 🐍 This one was tricky but so satisfying to solve.</p>
+                    </div>
+                    <div class="picturs">
+                        <img src="https://scontent.fqls3-1.fna.fbcdn.net/v/t39.30808-6/571155626_1997978374335686_5194798857286379781_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=aa7b47&_nc_eui2=AeHegQaLXWQZMMpgDqaiZE7QN9-q6EpNQ68336roSk1Dr-QC59ywrtCs_dUdhGYlP8v4T377uK1ce4tBlHY20GLx&_nc_ohc=pLhweFw9FnkQ7kNvwGZaNJy&_nc_oc=AdkaujF_-3dsKxXcXtqQmKTm6mKVUrSUKnGxh6ftIbRSozH5SQimRZMLQMtB38a73CA&_nc_zt=23&_nc_ht=scontent.fqls3-1.fna&_nc_gid=RweacXZKTPB2V_N1Hd2U9A&oh=00_Affs_hQpJjAdPZykLwZutv5t-P5lBiDkeIT1M0c82jktTQ&oe=69019E73" alt="Python code">
+                    </div>
+                    <div class="post-footer">
+                        <div class="likes">
+                            <i class="fa-solid fa-heart likefunction"></i>
+                            <p class="numberoflikes">42 likes</p>
+                        </div>
+                        <div class="coments">
+                            <i class="fa-solid fa-comment"></i>
+                            <p>12 comments</p>
+                        </div>
+                    </div>
+                    <div class="coment-sectins">
+                        <div class="comentss">
+                            <div class="coment-user">
+                                <img src="imgs/Sadie.png" alt="User" class="userimgs">
+                                <p class="usersnamwe">Sadie</p>
+                            </div>
+                            <div class="coment-text">
+                                # Time complexity? This looks efficient!
+                            </div>
+                        </div>
+                        <div class="comentss">
+                            <div class="coment-user">
+                                <img src="imgs/Jameson.png" alt="User" class="userimgs">
+                                <p class="usersnamwe">Jameson</p>
+                            </div>
+                            <div class="coment-text">
+                                print("O(n log n) - used merge sort approach!")
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comment-input-container">
+                        <input type="text" class="comment-input" placeholder="Add a comment...">
+                        <button class="comment-btn">Post</button>
+                    </div>
+                </div>
+
+                <!-- Post 3 -->
+                <div class="post">
+                    <div class="post-header">
+                        <img src="imgs/Jessica.png" alt="User" class="post-profile">
+                        <div class="post-user-info">
+                            <p class="post-username">Jessica</p>
+                            <span class="post-time">1 day ago</span>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p>Learning Three.js for 3D web experiences! The possibilities are endless 🌟</p>
+                    </div>
+                    <div class="picturs">
+                        <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Three.js project">
+                    </div>
+                    <div class="post-footer">
+                        <div class="likes">
+                            <i class="fa-solid fa-heart likefunction"></i>
+                            <p class="numberoflikes">31 likes</p>
+                        </div>
+                        <div class="coments">
+                            <i class="fa-solid fa-comment"></i>
+                            <p>5 comments</p>
+                        </div>
+                    </div>
+                    <div class="coment-sectins">
+                        <div class="comentss">
+                            <div class="coment-user">
+                                <img src="imgs/Wyatt.png" alt="User" class="userimgs">
+                                <p class="usersnamwe">Wyatt</p>
+                            </div>
+                            <div class="coment-text">
+                                /* Three.js is amazing! Check out their examples page */
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comment-input-container">
+                        <input type="text" class="comment-input" placeholder="Add a comment...">
+                        <button class="comment-btn">Post</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="mobilenavmenu">
+        <div class="nav-conteiner-mobile">
+            <nav>
+                <ul>
+                    <li><a href="home.html" class="active"><i class="fas fa-home"></i></a></li>
+                    <li><a href="challenge.html"><i class="fas fa-trophy"></i></a></li>
+                    <li><a href="chat.html"><i class="fas fa-comments"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <script src="JS/home.js"></script>
+</body>
+</html>
